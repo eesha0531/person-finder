@@ -1,0 +1,6 @@
+flask
+flask-cors
+duckduckgo_search
+requests
+beautifulsoup4
+python-dotenv

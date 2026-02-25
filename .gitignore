@@ -1,0 +1,30 @@
+# Ignore virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# IDE / editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS junk
+.DS_Store
+
+# Windows junk
+Thumbs.dbvene/
+venv/
+.venv/
+.env
