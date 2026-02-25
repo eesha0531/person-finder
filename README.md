@@ -34,5 +34,5 @@ For small/local businesses (e.g., Khaadi, Lions Sports Travel, boutique travel o
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/person-finder-tool.git
+git clone https://github.com/eesha0531/person-finder.git
 cd person-finder-tool
